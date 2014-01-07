@@ -17,6 +17,13 @@ The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtua
 
 # [[Types of Virtual Images]]
 
+There are several virtual images we aim to provide:
+
+1. [[OpenJDK 8/9 Development Image]]
+1. BuildFarm Node (**TBA**)
+
+Back to [[Home]]
+
 # [[Initial Setup]]
 There is some initial setup you need to start with.
 
