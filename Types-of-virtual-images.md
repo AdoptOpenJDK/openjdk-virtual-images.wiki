@@ -1,6 +1,6 @@
 There are several types of environment we aim to provide:
 
-## OpenJDK 8/9 Development Image
+# OpenJDK 8/9 Development Image
 
 This virtual image has the following attributes:
 
@@ -17,7 +17,7 @@ It will have the following software installed on it:
 * Eclipse and/or Netbeans
 * TODO
 
-## BuildFarm Node
+# BuildFarm Node
 
 TODO
 
