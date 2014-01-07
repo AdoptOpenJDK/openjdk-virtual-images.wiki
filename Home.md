@@ -6,37 +6,16 @@ The instructions in this document have not been verified yet, we still need to b
 
 # Introduction
 
-Adopt OpenJDK will provide a set of virtual images for various development efforts in the programme. These virtual images will be:
+Adopt OpenJDK will provide a set of virtual images for various development efforts in the programme. These virtual images will typically be:
 
-1. A Linux O/S hosted on VirtualBox
-1. Stopped/started via Vagrant
-1. Base attributes overridable by a Vagrantfile
-1. Software installed and configured via Chef
+1. A Linux O/S hosted on _VirtualBox_
+1. Be Stopped/started via _Vagrant_
+1. Have its Base attributes overridable by a _Vagrantfile_
+1. Have its software installed and configured via _Chef_
 
-# Types of Virtual Images
+The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtual Image containers (e.g.)
 
-There are several types of environment we aim to provide:
-
-## OpenJDK 8/9 Development Image
-
-This virtual image has the following attributes:
-
-* Linux O/S - Ubuntu 13-10 64bit
-* 2GB RAM
-* 20GB HDD
-* With a GUI (Unity)
-* 1 CPU is enabled
-
-It will have the following software installed on it:
-
-* OpenJDK Source code from jdk8/tl and/or jdk9 forests
-* jtreg
-* Eclipse and/or Netbeans
-* TODO
-
-## BuildFarm Node
-
-TODO
+# [[Types of Virtual Images]]
 
 # Initial Setup
 There is some initial setup you need to start with.
