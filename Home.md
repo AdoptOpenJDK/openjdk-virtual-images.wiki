@@ -17,12 +17,11 @@ The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtua
 
 # [[Types of Virtual Images]]
 
-# Initial Setup
+# [[Initial Setup]]
 There is some initial setup you need to start with.
 
-## VirtualBox
+## [[VirtualBox]]
 
-VirtualBox is a popular virtual image container, Install the package for your O/S from https://www.virtualbox.org/
 
 ## Vagrant
 
