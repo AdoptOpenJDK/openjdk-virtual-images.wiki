@@ -36,35 +36,11 @@ There is some initial setup you need to start with.
 In order to create new virtual images for the Adopt OpenJDK programme you need to follow these broad steps (detailed instructions follow):
 
 1. [[Create a Base Box]] - via Packer.io/Veewee (**TODO** Veewee to be deprecated)
-1. Add the box to Vagrant
+1. [[Add the box to Vagrant]]
 1. Export the box to virtual image (VirtualBox or other Virtual Image container)
 1. Create/Update the Vagrantfile
 1. Upload the virtual image and the Vagrantfile to the Adopt OpenJDK GitHub repo / webserver (**TBA**)
 1. Create/Update the Chef Cookbooks and Recipes
-
-
-## 2. Add the box to Vagrant
-You can then add the newly created box into Vagrant:
-
-`vagrant box add 'openjdk-development' '<location of openjdk-development.box>'`
-
-### Initialise the box
-This creates the initial `Vagrantfile`.
-
-`vagrant init 'openjdk-development'`
-
-### Boot the box
-
-`vagrant up`
-
-### SSH into the box
-
-`vagrant ssh`
-
-You can login with the usual vagrant credentials of:
-
-**Username:** `vagrant`
-**Password:** `vagrant`
 
 ## 3. Upload the Base Box
 **TODO**
