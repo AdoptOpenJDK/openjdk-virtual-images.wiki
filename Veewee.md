@@ -1,4 +1,3 @@
-## Veewee
 Veewee is a Ruby based framework to assist you in creating base box images for use by VirtualBox (and other virtual image containers).
 
 See https://github.com/jedi4ever/veewee for full details on how to install and run this framework. 
