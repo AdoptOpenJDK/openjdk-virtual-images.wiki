@@ -30,7 +30,7 @@ There is some initial setup you need to start with.
 1. [[VirtualBox]]
 1. [[Vagrant]]
 1. [[Packer.io]]
-1. [[Veewee]] - **TODO Veewee will be deprecated**
+1. [[Veewee]] **TODO Veewee will be deprecated**
 
 # Creating a new Virtual Image
 
