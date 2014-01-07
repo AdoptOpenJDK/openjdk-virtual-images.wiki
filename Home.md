@@ -24,7 +24,7 @@ There are several virtual images we aim to provide:
 
 Back to [[Home]]
 
-# [[Initial Setup]]
+# Initial Setup
 There is some initial setup you need to start with.
 
 1. [[VirtualBox]]
