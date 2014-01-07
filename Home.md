@@ -58,6 +58,27 @@ Install from the command line:
 	
 `sudo apt-get install vagrant`
 
+## Packer.io
+Veewee is a Python based framework to assist you in creating base box images for use by VirtualBox (and other virtual image containers).
+
+See https://packer.io/ for full details on how to install and run this framework. 
+
+### (Optional) veewee-to-packer
+If you have Veewee templates you can export them to packer via:
+
+```
+sudo gem install veewee-to-packer
+veewee-to-packer <definition.rb file for your template>
+```
+
+### Download
+Download packer for your O/S from http://www.packer.io/downloads.html
+
+### Install
+Install packer for your O/S by following http://www.packer.io/intro/getting-started/setup.html
+
+
+
 ## Veewee
 Veewee is a Ruby based framework to assist you in creating base box images for use by VirtualBox (and other virtual image containers).
 
