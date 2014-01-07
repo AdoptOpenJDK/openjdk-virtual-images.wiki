@@ -15,7 +15,7 @@ Adopt OpenJDK will provide a set of virtual images for various development effor
 
 The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtual Image containers (e.g.)
 
-# [[Types of Virtual Images]]
+# Types of Virtual Images
 
 There are several virtual images we aim to provide:
 
