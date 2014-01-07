@@ -29,4 +29,12 @@ You can also optionally install Veewee as a Vagrant plugin, e.g:
 
 `sudo vagrant plugin install veewee`
 
+# (Optional) veewee-to-packer
+If you have Veewee templates you can export them to packer via:
+
+```
+sudo gem install veewee-to-packer
+veewee-to-packer <definition.rb file for your template>
+```
+
 Back to [[Home]]
