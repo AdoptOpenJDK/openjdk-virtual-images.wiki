@@ -29,13 +29,13 @@ There is some initial setup you need to start with.
 
 1. [[VirtualBox]]
 1. [[Vagrant]]
-1. [[Packer.io]] & [[Veewee]] **TODO Veewee will be deprecated**
+1. [[Packer.io]]
 
 # Creating a new Virtual Image
 
 In order to create new virtual images for the Adopt OpenJDK programme you need to follow these broad steps (detailed instructions follow):
 
-1. [[Create a Base Box]] - via Packer.io/Veewee (**TODO** Veewee to be deprecated)
+1. [[Create a Base Box]]
 1. [[Add the box to Vagrant]]
 1. Export the box to virtual image (VirtualBox or other Virtual Image container)
 1. Create/Update the Vagrantfile
