@@ -4,7 +4,7 @@ Building a base box is done via the _packer.io_ tool.
 
 # Inspect the template
 
-For example:
+This lets you know what builders (e.g. virtual-box-iso, vmware-iso) and processors are available. For example:
 
 `packer inspect openjdk-development.json`
 
