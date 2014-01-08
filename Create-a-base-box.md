@@ -34,4 +34,8 @@ The following command will run for sometime, creating brand new image(s) and pro
 **NOTE**: `packer build -only=<name of builder you want to build>` builds for that specific builder. <br />
 **NOTE**: `packer build -except=<comma separated list of builders you want to exclude>` builds all builders excluding name builders.
 
+## Debug
+
+You can change the `"headless": true` to `"headless": false` inside the JSON to see what's happening on the guest O/S whilst it's building.
+
 Back to [[Home]]
