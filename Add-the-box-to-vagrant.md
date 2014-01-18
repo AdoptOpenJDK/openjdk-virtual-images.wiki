@@ -28,4 +28,10 @@ You can login with the usual vagrant credentials of:
 
 `vagrant halt`
 
+### Destroy the box
+
+This will remove the Vagrant box if you want to `vagrant up` from a completely clean state.
+
+`vagrant destroy`
+
 Back to [[Home]]
