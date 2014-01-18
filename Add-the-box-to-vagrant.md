@@ -24,4 +24,8 @@ You can login with the usual vagrant credentials of:
 **Username:** `vagrant`<br>
 **Password:** `vagrant`
 
+### Shutdown the box
+
+`vagrant halt`
+
 Back to [[Home]]
