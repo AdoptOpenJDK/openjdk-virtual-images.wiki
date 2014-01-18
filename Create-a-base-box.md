@@ -28,7 +28,7 @@ You can then alter the JSON template (e.g. _openjdk-development.json_) to alter 
 
 The following command will run for sometime, creating brand new image(s) and provisioning them, for example:
 
-`packer build -force -only=virtualbox-iso openjdk-development.json`
+`packer build -force openjdk-development.json`
 
 **NOTE**: `-force` forces the build (and overrides the old artifacts). <br />
 **NOTE**: `packer build -only=<name of builder you want to build>` builds for that specific builder. <br />
