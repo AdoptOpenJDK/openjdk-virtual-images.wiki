@@ -21,7 +21,7 @@ This creates the initial `Vagrantfile`.
 
 You can login with the usual vagrant credentials of:
 
-**Username:** `vagrant`
+**Username:** `vagrant`<br>
 **Password:** `vagrant`
 
 Back to [[Home]]
