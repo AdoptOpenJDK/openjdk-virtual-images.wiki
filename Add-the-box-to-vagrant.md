@@ -28,6 +28,12 @@ You can login with the usual vagrant credentials of:
 
 `vagrant halt`
 
+### Re-(Provision) the box
+
+If there was an error in the initial provisioning of the box (in our case from Chef) this will allow you to re-provision the Vagrant box after you fix the provisioner.
+
+`vagrant provision`
+
 ### Destroy the box
 
 This will remove the Vagrant box if you want to `vagrant up` from a completely clean state.
