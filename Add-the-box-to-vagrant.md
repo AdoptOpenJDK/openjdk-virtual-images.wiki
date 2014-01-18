@@ -1,6 +1,8 @@
 You can then add the newly created box into Vagrant:
 
-`vagrant box add 'openjdk-development' '<location of openjdk-development.box>'`
+`vagrant box add 'openjdk-development' '<location of openjdk-development.box>' -f`
+
+**NOTE** `-f` forces the override of the previous box 
 
 ### Initialise the box
 This creates the initial `Vagrantfile`.
