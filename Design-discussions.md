@@ -30,4 +30,4 @@ Adopt OpenJDK will provide a set of virtual images for various development effor
 - Be Stopped/started via Vagrant
 - Have its Base attributes overridable by a Vagrantfile
 - Have its software installed and configured via Chef
-- The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtual Image containers (e.g.)
+- The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtual Image containers (e.g. QEMU)
