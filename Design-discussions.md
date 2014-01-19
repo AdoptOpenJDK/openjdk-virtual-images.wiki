@@ -11,7 +11,7 @@ The proposed solution to these issues is for the OpenJDK project to produce, mak
 
 ## Requirements
 ### OS independence
-Contributors should be able to set up the standard build environment under any operating system. _(Note: constrain to 64-bit only?)_
+Contributors should be able to set up the standard build environment under any operating system.
 
 ### Minimal prerequisite software
 Contributors should have to install minimal software on their machines in order for the build environment to run.
@@ -78,16 +78,6 @@ It would be preferable to have a single configuration management system for both
 The VM image will be configured to periodically check out and apply the latest operating system and build environment manifests from the OpenJDK infrastructure github repository.
 
 For each of these manifests, there will be at least 2 branches; `stable` and `testing`. Virtual machines will by default be configured to retrieve and apply manifests from the `stable` branches. Proposed changes to the build environment will always be merged into the `testing` branch and tested by the OpenJDK developers/willing volunteers before being merged into `stable` for general release.
-
-# Introduction
-_(robbed from original home page)_
-Adopt OpenJDK will provide a set of virtual images for various development efforts in the programme. These virtual images will typically be:
-
-- A Linux O/S hosted on VirtualBox
-- Be Stopped/started via Vagrant
-- Have its Base attributes overridable by a Vagrantfile
-- Have its software installed and configured via Chef
-- The scope may expand to other Guest Operating Systems (e.g. Mac OS X) and Virtual Image containers (e.g. QEMU)
 
 [packer]: http://packer.io
 [vbox]: https://www.virtualbox.org/
