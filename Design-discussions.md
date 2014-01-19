@@ -7,7 +7,7 @@ One of the main obstacles for new contributors to the OpenJDK project is setting
 
 Those contributors who have enough knowledge to satisfy these dependencies and get to the point where OpenJDK builds will likely each end up with subtle differences in their development environments. These differences may be harmless in the general case, but may lead to difficult to reproduce bugs/behaviour, impeding collaboration between developers.
 
-A proposed solution to these issues is for the OpenJDK project to produce, make available and maintain on an ongoing basis a standard build environment for the use of anyone wishing to contribute to the project. Hence a new contributor would have almost no prework to do before being able to modify OpenJDK and then build and test their changes.
+The proposed solution to these issues is for the OpenJDK project to produce, make available and maintain on an ongoing basis a standard build environment for the use of anyone wishing to contribute to the project. Hence a new contributor would have almost no prework to do before being able to modify OpenJDK and then build and test their changes.
 
 ## Requirements
 ### OS independence
@@ -22,7 +22,19 @@ Contributors who have slightly differing requirements/use cases should be able t
 ### Field upgradeability
 Many contributors will be unable to repeatedly download large files in order to obtain the latest revision of the build environment, due to bandwidth constraints and/or costs. It is therefore desirable for an instance of the build environment to be incrementally updated after its initial setup.
 
-# Introduction
+# Design overview
+The OpenJDK virtual images project aims to make available the following to end users:
+
+- A standard Linux development environment encapsulated within a virtual machine image.
+    - Note that while VMs providing other OSes may be provided in future, this is not an initial goal. 
+
+In order to provide this environment, the following components will be developed:
+
+- A means of producing a consistent, minimal Linux installation within a virtual machine container.
+- A Vagrantfile wrapping the machine image, allowing various properties of the virtual machine to be modified by individual contributors to suit their needs.
+- A published set of configuration management manifests which, when applied to the base image mentioned above, will result in a fully functional development environment within which it is possible to modify, build and test the OpenJDK project.
+
+# Introduction  
 _(robbed from original home page)_
 Adopt OpenJDK will provide a set of virtual images for various development efforts in the programme. These virtual images will typically be:
 
