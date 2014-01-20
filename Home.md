@@ -1,5 +1,7 @@
 Welcome to the openjdk-virtual-images wiki!
 
+See [[Design Discussions]] for an overriding explanation.
+
 # WARNING
 
 The instructions in this document have not been verified yet, we still need to build some virtual images to prove the instructions!
