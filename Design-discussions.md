@@ -41,7 +41,7 @@ We now proceed to discuss the various components in some detail, specifying tech
 ### Operating system
 Ubuntu has been chosen as the base operating system upon which the development containers will be built. It is a commercially developed, freely available Linux distribution with a predictable and relatively frequent release cycle.
 
-* Discussion point: current base image in repo is based on 13.10. Any objection to using 13.04 (LTS), for predictability of base image upgrade?
+Current base image in repo is based on 13.10. We will move to 14.04 (LTS), for predictability of base image upgrade when it comes out.
 
 ### Image build
 [Packer][packer] is a tool used to create identical machine images for multiple platforms from a single source configuration.
