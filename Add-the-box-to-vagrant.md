@@ -4,16 +4,12 @@ You can then add the newly created box into Vagrant:
 
 **NOTE** `-f` forces the override of the box if you had a previous version
 
-### Initialise the box
-**WARNING** This step will be going away as we will be providing a pre-built `Vagrantfile`
-
-This creates the initial `Vagrantfile`.
-
-`vagrant init 'openjdk-development'`
-
 ### Boot the box
 
-`vagrant up`
+```
+cd Vagrant
+vagrant up
+```
 
 ### SSH into the box
 
