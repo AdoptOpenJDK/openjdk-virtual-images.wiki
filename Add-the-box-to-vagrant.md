@@ -11,10 +11,16 @@ Go to the _chef_ directory off the root of this project, that's where the defaul
 `vagrant up`
 
 ### SSH into the box
+Once the box has been provisioned you can SSH into it.
 
 `vagrant ssh`
 
-You can login with the usual vagrant credentials of:
+You can login with the credentials of:
+
+**Username:** `openjdk`<br>
+**Password:** `openjdk`
+
+If you need to do something with sudo rights then use:
 
 **Username:** `vagrant`<br>
 **Password:** `vagrant`
