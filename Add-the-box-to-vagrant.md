@@ -6,10 +6,9 @@ You can then add the newly created box into Vagrant:
 
 ### Boot the box
 
-```
-cd Vagrant
-vagrant up
-```
+Go to the _Vagrant_ directory off the root of this project, that's where the default _Vagrantfile_ is.  In that directory execute:
+
+`vagrant up`
 
 ### SSH into the box
 
