@@ -6,7 +6,7 @@ You can then add the newly created box into Vagrant:
 
 ### Boot the box
 
-Go to the _Vagrant_ directory off the root of this project, that's where the default _Vagrantfile_ is.  In that directory execute:
+Go to the _chef_ directory off the root of this project, that's where the default _Vagrantfile_ is.  In that directory execute:
 
 `vagrant up`
 
