@@ -6,6 +6,6 @@ See https://packer.io/ for full details on how to install and run this framework
 Download packer for your O/S from http://www.packer.io/downloads.html
 
 # Install
-Install packer for your O/S by following http://www.packer.io/intro/getting-started/setup.html
+Install packer for your O/S by following http://www.packer.io/intro/getting-started/install.html
 
 Back to [[Home]]
